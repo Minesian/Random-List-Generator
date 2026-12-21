@@ -4,7 +4,7 @@ import random
 # Generator
 def rdgen():
 
-    list  = []
+    randlist  = []
 
     # invalid inputs for c
     try:
@@ -34,9 +34,9 @@ def rdgen():
             return
 
         for i in range(0, c):
-            list.append(random.randint(s, h))
+            randlist.append(random.randint(s, h))
 
-        return list
+        return randlist
 
     # float lists
     elif iof == "f":
@@ -53,9 +53,9 @@ def rdgen():
             return
 
         for i in range(0, c):
-            list.append(random.uniform(s, h))
+            randlist.append(random.uniform(s, h))
 
-        return list
+        return randlist
 
     else:
         print("Invalid input.")
