@@ -1,16 +1,25 @@
+# Made by Minesian
+
 import random
+# Generator
 def rdgen():
 
     list  = []
 
+    # invalid inputs for c
     try:
         c = int(input("How many random numbers? (positive integer): "))
     except ValueError:
         print("Invalid input. Enter a positive integer.")
         return
+
+    if c <= 0:
+        print("Invalid input.")
+        return
     
     iof = input("Integers only or floats? (i/f): ").lower()
 
+    # integer lists
     if iof == "i":
 
         s = int(input("Lowest possible number: "))
@@ -21,6 +30,7 @@ def rdgen():
 
         return list
 
+    # float lists
     elif iof == "f":
 
         s = float(input("Lowest possible number: "))
@@ -34,8 +44,6 @@ def rdgen():
     else:
         print("Invalid input.")
         return
-    
-    return str("Wanna sort the list?"), str("Visit https://github.com/Minesian/Analytics-Calculator/tree/main")
 
 
 #replay
@@ -56,6 +64,8 @@ while running:
 
         elif redo == "n":
             print("Done.")
+            print("Wanna sort the list?")
+            print("Visit https://github.com/Minesian/Analytics-Calculator/tree/main")
             running = False
             break
 
