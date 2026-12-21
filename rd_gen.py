@@ -24,14 +24,13 @@ def rdgen():
 
         try:
             s = int(input("Lowest possible number: "))
-        except ValueError:
-            print("Invalid input.")
-            return
-        
-        try:
             h = int(input("Highest possible number: "))
         except ValueError:
             print("Invalid input.")
+            return
+
+        if s > h:
+            print("Lowest number cannot be higher than highest number.")
             return
 
         for i in range(0, c):
@@ -44,14 +43,13 @@ def rdgen():
 
         try:
             s = float(input("Lowest possible number: "))
-        except ValueError:
-            print("Invalid input.")
-            return
-        
-        try:
             h = float(input("Highest possible number: "))
         except ValueError:
             print("Invalid input.")
+            return
+
+        if s > h:
+            print("Lowest number cannot be higher than highest number.")
             return
 
         for i in range(0, c):
@@ -62,7 +60,6 @@ def rdgen():
     else:
         print("Invalid input.")
         return
-
 
 #replay
 running = True
