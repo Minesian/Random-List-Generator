@@ -22,8 +22,17 @@ def rdgen():
     # integer lists
     if iof == "i":
 
-        s = int(input("Lowest possible number: "))
-        h = int(input("Highest possible number: "))
+        try:
+            s = int(input("Lowest possible number: "))
+        except ValueError:
+            print("Invalid input.")
+            return
+        
+        try:
+            h = int(input("Highest possible number: "))
+        except ValueError:
+            print("Invalid input.")
+            return
 
         for i in range(0, c):
             list.append(random.randint(s, h))
@@ -33,8 +42,17 @@ def rdgen():
     # float lists
     elif iof == "f":
 
-        s = float(input("Lowest possible number: "))
-        h = float(input("Highest possible number: "))
+        try:
+            s = float(input("Lowest possible number: "))
+        except ValueError:
+            print("Invalid input.")
+            return
+        
+        try:
+            h = float(input("Highest possible number: "))
+        except ValueError:
+            print("Invalid input.")
+            return
 
         for i in range(0, c):
             list.append(random.uniform(s, h))
